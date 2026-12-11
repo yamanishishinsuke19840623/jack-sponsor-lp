@@ -367,7 +367,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
   <div class="nav-logo">着物マジシャン JACK</div>
   <div class="nav-right">
     <button id="lang-toggle" onclick="toggleLang()">EN</button>
-    <button class="nav-cta" data-i18n="nav.cta" onclick="document.getElementById('plans').scrollIntoView({behavior:'smooth'})">支援終了のご報告</button>
+    <button class="nav-cta" data-i18n="nav.cta" onclick="location.href='./support/'">いまの旅を応援する</button>
   </div>
 </nav>
 
@@ -386,8 +386,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
       <div class="hero-badge-item" data-i18n="hero.badge4">ユーラシア徒歩横断<strong>13,000km達成</strong></div>
     </div>
     <div class="hero-btns">
-      <a class="btn-primary" href="#plans" data-i18n="hero.btn1">支援終了のご報告</a>
-      <a class="btn-primary support-link" href="./support/">いまの旅を応援する</a>
+      <a class="btn-primary support-link" href="./support/" data-i18n="hero.btn1">いまの旅を応援する</a>
       <a class="btn-outline" href="#journey" data-i18n="hero.btn2">旅を知る</a>
     </div>
     <div id="visitor-count"><span data-i18n="hero.visitorPre">このページを見た人: </span><span id="v-count">0</span><span data-i18n="hero.visitorPost">人</span></div>
@@ -1707,7 +1706,7 @@ var EN_TITLE = 'Kimono Magician Jack | Walking Across America — Crowdfunding C
 var EN_DESCRIPTION = "Having walked the length of Japan and across Eurasia, Kimono Magician Jack (Motoki Sato) is now walking across America. Crowdfunding has ended. Thank you for your support.";
 
 var I18N_EN = {
-  "nav.cta": "Crowdfunding Results",
+  "nav.cta": "Support the Journey",
 
   "hero.badgeTop": "WALKING ACROSS AMERICA 2026 — Crowdfunding Closed",
   "hero.title": "Because it's needless —<br><span>that's why I walk the earth.</span>",
@@ -1716,7 +1715,7 @@ var I18N_EN = {
   "hero.badge2": "Circled South America, <strong>crossed Central & North America</strong>",
   "hero.badge3": "250kg rickshaw, <strong>the length of Japan on foot</strong>",
   "hero.badge4": "Eurasia on foot — <strong>13,000km achieved</strong>",
-  "hero.btn1": "Crowdfunding Results",
+  "hero.btn1": "Support the Journey",
   "hero.btn2": "Discover the Journey",
   "hero.visitorPre": "Page views: ",
   "hero.visitorPost": "",
@@ -1993,7 +1992,7 @@ var I18N_EN = {
   "stay.suffix": " elapsed"
 };
 
-Object.assign(I18N_EN, {"nav.cta": "Crowdfunding Results", "hero.btn1": "Crowdfunding Results", "hero.badgeTop": "WALKING ACROSS AMERICA 2026 — CROWDFUNDING CLOSED", "hero.typingFixed": "Having crossed Japan and Eurasia on foot, Jack is now walking across America.", "journey.p3.tagGold": "Walking Across America", "plans.title": "Thank you for <em>your support.</em>", "plans.desc": "Crowdfunding has ended. Thank you for your generous support and encouragement.", "funding.supportersSuffix": " people supported this journey", "sponsors.empty": "Thank you to everyone who supported this journey.", "footer.sub": "Walking Around the World — The Journey Continues"});
+Object.assign(I18N_EN, {"nav.cta": "Support the Journey", "hero.btn1": "Support the Journey", "hero.badgeTop": "WALKING ACROSS AMERICA 2026 — CROWDFUNDING CLOSED", "hero.typingFixed": "Having crossed Japan and Eurasia on foot, Jack is now walking across America.", "journey.p3.tagGold": "Walking Across America", "plans.title": "Thank you for <em>your support.</em>", "plans.desc": "Crowdfunding has ended. Thank you for your generous support and encouragement.", "funding.supportersSuffix": " people supported this journey", "sponsors.empty": "Thank you to everyone who supported this journey.", "footer.sub": "Walking Around the World — The Journey Continues"});
 function applyLang(lang) {
   document.querySelectorAll('[data-i18n]').forEach(function(el) {
     var key = el.getAttribute('data-i18n');
